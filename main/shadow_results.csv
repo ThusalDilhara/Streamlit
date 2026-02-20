@@ -1,0 +1,106 @@
+Rank,International_Player,International_Archetype,Domestic_Shadow,Domestic_Archetype,Similarity_Score,Same_Archetype,Int_SR,Dom_SR,Int_Ave,Dom_Ave
+1,AD Mathews,1,Himasha Liyanage,2,0.787,No,124.0,100.4,27.4,19.8
+2,AD Mathews,1,Nipun Karunanayake,2,0.864,No,124.0,103.7,27.4,19.3
+3,AD Mathews,1,Sonal Dinusha,1,0.884,Yes,124.0,104.4,27.4,20.8
+1,Asela Gunaratne,1,Gimadu Malkam,1,1.268,Yes,118.6,82.0,26.7,14.6
+2,Asela Gunaratne,1,Kavindu Dilhara,2,1.869,No,118.6,95.7,26.7,16.8
+3,Asela Gunaratne,1,Randunu Ganganath,2,1.927,No,118.6,92.0,26.7,14.7
+1,BKG Mendis,0,Kavin Bandara,0,1.24,Yes,137.6,129.4,30.2,24.9
+2,BKG Mendis,0,Muditha Lakshan,0,1.251,Yes,137.6,124.8,30.2,27.7
+3,BKG Mendis,0,S Daniel,0,1.742,Yes,137.6,123.5,30.2,23.7
+1,C Karunaratne,2,Sammu Ashan,2,0.622,Yes,129.2,115.2,24.7,16.1
+2,C Karunaratne,2,Sanoj Darshika,2,0.795,Yes,129.2,113.1,24.7,16.3
+3,C Karunaratne,2,Mohammed Shamaaz,2,1.38,Yes,129.2,105.7,24.7,18.4
+1,CK Kapugedera,2,Wanuja Sahan,2,1.016,Yes,129.4,117.4,20.6,9.0
+2,CK Kapugedera,2,Nadeera Balasooriya,2,1.155,Yes,129.4,113.1,20.6,13.2
+3,CK Kapugedera,2,Kavindu Nirmana,0,1.265,No,129.4,119.4,20.6,12.3
+1,DM de Silva,2,Sanoj Darshika,2,0.643,Yes,125.7,113.1,23.6,16.3
+2,DM de Silva,2,Sithara Hapuhinna,2,0.744,Yes,125.7,109.1,23.6,13.2
+3,DM de Silva,2,Pavan Rathnayaka,2,0.811,Yes,125.7,102.7,23.6,14.1
+1,DPMD Jayawardene,0,S Daniel,0,0.816,Yes,132.0,123.5,29.3,23.7
+2,DPMD Jayawardene,0,Kavin Bandara,0,0.873,Yes,132.0,129.4,29.3,24.9
+3,DPMD Jayawardene,0,Muditha Lakshan,0,1.407,Yes,132.0,124.8,29.3,27.7
+1,Dilshan Munaweera,0,Omesh Mendis,0,1.879,Yes,125.5,121.6,22.2,15.3
+2,Dilshan Munaweera,0,Pulindu Perera,0,5.936,Yes,125.5,104.2,22.2,14.3
+3,Dilshan Munaweera,0,Hasitha Amarasinghe,0,6.432,Yes,125.5,99.2,22.2,10.7
+1,I Udana,4,Wanuja Sahan,2,1.729,No,132.0,117.4,16.2,9.0
+2,I Udana,4,Lahiru Abeysinghe,3,2.534,No,132.0,130.0,16.2,7.8
+3,I Udana,4,K Nadeeshan,4,2.594,Yes,132.0,113.5,16.2,7.0
+1,J Liyanage,1,PADLR Sandakan,1,4.649,Yes,111.8,53.6,18.1,5.0
+2,J Liyanage,1,Kanchana De Livera,1,7.761,Yes,111.8,68.8,18.1,7.8
+3,J Liyanage,1,Bawantha Jayasinghe,1,8.525,Yes,111.8,74.3,18.1,5.2
+1,KC Sangakkara,2,Sangeeth Cooray,2,0.486,Yes,126.4,113.4,29.3,23.0
+2,KC Sangakkara,2,Sakuna Liyanage,2,0.546,Yes,126.4,110.4,29.3,22.6
+3,KC Sangakkara,2,Sachitha Jayatilake,2,0.844,Yes,126.4,118.1,29.3,24.6
+1,KIC Asalanka,2,Nadeera Balasooriya,2,0.558,Yes,128.4,113.1,23.4,13.2
+2,KIC Asalanka,2,C Gomez,2,0.889,Yes,128.4,109.7,23.4,13.2
+3,KIC Asalanka,2,Janishka Perera,2,0.931,Yes,128.4,113.6,23.4,16.7
+1,KNA Bandara,1,Risira Weerasuriya,1,8.772,Yes,121.9,82.2,30.6,29.3
+2,KNA Bandara,1,Pasindu Sooriyabandara,2,10.721,No,121.9,113.6,30.6,33.4
+3,KNA Bandara,1,K Pathiratne,1,11.592,Yes,121.9,100.0,30.6,26.0
+1,LD Chandimal,2,C Wickramasinghe,2,1.567,Yes,123.6,113.4,30.1,26.9
+2,LD Chandimal,2,Nimesha Gunasinghe,2,1.639,Yes,123.6,100.3,30.1,21.1
+3,LD Chandimal,2,Sakuna Liyanage,2,1.8,Yes,123.6,110.4,30.1,22.6
+1,Lahiru Thirimanne,1,Alankara Asanka,1,0.746,Yes,118.1,75.7,22.4,11.9
+2,Lahiru Thirimanne,1,Sasindu Malshan,1,0.85,Yes,118.1,75.2,22.4,11.8
+3,Lahiru Thirimanne,1,Malinga Amarasinghe,1,1.146,Yes,118.1,85.7,22.4,13.2
+1,MADI Hemantha,4,Pramod Madushan,2,1.686,No,121.6,89.1,16.8,7.6
+2,MADI Hemantha,4,Rahul Gunasekara,2,1.705,No,121.6,89.0,16.8,10.3
+3,MADI Hemantha,4,Vishara Fernando,2,1.781,No,121.6,81.9,16.8,8.0
+1,MD Gunathilaka,0,Ron Chandraguptha,0,0.484,Yes,125.9,106.8,24.1,15.7
+2,MD Gunathilaka,0,Eranga Jayakodyge,2,0.991,No,125.9,100.8,24.1,13.9
+3,MD Gunathilaka,0,C Gomez,2,1.054,No,125.9,109.7,24.1,13.2
+1,MD Shanaka,0,SMLD Samarakoon,0,1.004,Yes,142.4,133.8,26.2,17.2
+2,MD Shanaka,0,Movin Subasingha,0,1.125,Yes,142.4,153.1,26.2,19.7
+3,MD Shanaka,0,PTM Dabare,0,1.141,Yes,142.4,135.8,26.2,20.0
+1,MDKJ Perera,0,Tharindu Rathnayake,0,0.502,Yes,137.8,126.4,26.9,19.1
+2,MDKJ Perera,0,L Croospulle,0,0.602,Yes,137.8,129.8,26.9,20.5
+3,MDKJ Perera,0,LU Igalagamage,0,0.846,Yes,137.8,131.2,26.9,20.4
+1,MNK Fernando,2,Danal Hemananda,2,0.413,Yes,123.9,103.4,25.0,17.4
+2,MNK Fernando,2,Leo Fransisco,2,0.514,Yes,123.9,100.4,25.0,15.4
+3,MNK Fernando,2,Nimnaka Ratnayake,2,1.163,Yes,123.9,96.4,25.0,13.6
+1,Milinda Siriwardana,3,Chamindu Wijesinghe,0,1.316,No,140.6,131.0,19.4,12.2
+2,Milinda Siriwardana,3,Lahiru Abeysinghe,3,1.89,Yes,140.6,130.0,19.4,7.8
+3,Milinda Siriwardana,3,Wanuja Sahan,2,1.943,No,140.6,117.4,19.4,9.0
+1,N Dickwella,3,Vishen Halambage,0,5.581,No,145.0,168.6,21.4,28.2
+2,N Dickwella,3,M Tharupathi,3,8.493,Yes,145.0,154.2,21.4,9.8
+3,N Dickwella,3,Movin Subasingha,0,9.896,No,145.0,153.1,21.4,19.7
+1,Oshada Fernando,1,CAK Rajitha,1,0.497,Yes,116.1,73.6,21.9,11.2
+2,Oshada Fernando,1,Alankara Asanka,1,1.023,Yes,116.1,75.7,21.9,11.9
+3,Oshada Fernando,1,Dhanuja Induwara,1,1.543,Yes,116.1,82.1,21.9,11.0
+1,P Nissanka,2,Kasun Vidura,2,0.821,Yes,124.9,112.3,28.2,22.2
+2,P Nissanka,2,Sangeeth Cooray,2,1.001,Yes,124.9,113.4,28.2,23.0
+3,P Nissanka,2,Sakuna Liyanage,2,1.031,Yes,124.9,110.4,28.2,22.6
+1,PBB Rajapaksa,0,Sithara Gimhana,0,0.852,Yes,136.9,128.0,23.3,15.2
+2,PBB Rajapaksa,0,Ravindu Rathnayake,0,1.215,Yes,136.9,127.0,23.3,14.8
+3,PBB Rajapaksa,0,Chathuranga Jayathilaka,0,1.354,Yes,136.9,125.8,23.3,17.3
+1,PC de Silva,4,Senitha Halambage,3,5.505,No,124.9,141.7,14.0,0.0
+2,PC de Silva,4,Pawan Sandesh,4,7.559,Yes,124.9,78.6,14.0,5.0
+3,PC de Silva,4,N Thushara,4,7.806,Yes,124.9,67.8,14.0,4.0
+1,PHKD Mendis,2,Sammu Ashan,2,0.858,Yes,128.4,115.2,26.7,16.1
+2,PHKD Mendis,2,Sanoj Darshika,2,0.869,Yes,128.4,113.1,26.7,16.3
+3,PHKD Mendis,2,Lasith Abeyrathna,2,0.96,Yes,128.4,107.3,26.7,19.3
+1,PW Hasaranga,3,Lahiru Abeysinghe,3,1.79,Yes,144.0,130.0,17.3,7.8
+2,PW Hasaranga,3,Chamindu Wijesinghe,0,2.639,No,144.0,131.0,17.3,12.2
+3,PW Hasaranga,3,Thevindu Senaratna,0,2.742,No,144.0,123.5,17.3,9.7
+1,S Samarawickrama,1,Pawan Pathiraja,2,1.119,No,121.3,96.4,28.0,20.4
+2,S Samarawickrama,1,Raveen De Silva,1,1.639,Yes,121.3,100.0,28.0,23.0
+3,S Samarawickrama,1,Himasha Liyanage,2,1.856,No,121.3,100.4,28.0,19.8
+1,SMA Priyanjan,2,Rahul Gunasekara,2,0.998,Yes,122.1,89.0,20.4,10.3
+2,SMA Priyanjan,2,Sandun Mendis,2,1.024,Yes,122.1,88.9,20.4,12.0
+3,SMA Priyanjan,2,E Malinga,2,1.108,Yes,122.1,92.3,20.4,8.0
+1,SSD Arachchige,1,Vishwa Lahiru,1,1.194,Yes,119.9,87.3,24.3,17.7
+2,SSD Arachchige,1,Gimadu Malkam,1,1.374,Yes,119.9,82.0,24.3,14.6
+3,SSD Arachchige,1,Malinga Amarasinghe,1,1.658,Yes,119.9,85.7,24.3,13.2
+1,Shehan Jayasuriya,2,Randunu Ganganath,2,0.479,Yes,121.8,92.0,23.6,14.7
+2,Shehan Jayasuriya,2,Kevin Perera,2,0.573,Yes,121.8,93.4,23.6,14.0
+3,Shehan Jayasuriya,2,Roscoe Thattil,2,0.714,Yes,121.8,94.1,23.6,13.4
+1,TM Dilshan,0,DN Wellalage,2,1.355,No,122.8,106.4,27.0,18.2
+2,TM Dilshan,0,Jeewaka Sashin,2,1.515,No,122.8,100.0,27.0,20.3
+3,TM Dilshan,0,Kasun Vidura,2,1.679,No,122.8,112.3,27.0,22.2
+1,WIA Fernando,0,PTM Dabare,0,0.77,Yes,138.4,135.8,27.6,20.0
+2,WIA Fernando,0,Kamil Mishara,0,0.782,Yes,138.4,139.3,27.6,22.4
+3,WIA Fernando,0,LU Igalagamage,0,0.983,Yes,138.4,131.2,27.6,20.4
+1,WU Tharanga,0,Kasun Vidura,2,1.171,No,127.2,112.3,29.0,22.2
+2,WU Tharanga,0,Yashodha Lanka,0,1.258,Yes,127.2,118.1,29.0,20.4
+3,WU Tharanga,0,S Daniel,0,1.35,Yes,127.2,123.5,29.0,23.7
